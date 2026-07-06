@@ -1,0 +1,1 @@
+# Analisis_quinua_G2_UIII
